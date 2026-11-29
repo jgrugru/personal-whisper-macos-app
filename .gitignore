@@ -1,0 +1,14 @@
+# Build output
+build/
+build-test/
+DerivedData/
+
+# Xcode user state
+xcuserdata/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Local-only docs
+PLAN.md
